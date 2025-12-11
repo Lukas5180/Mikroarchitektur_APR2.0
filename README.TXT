@@ -1,23 +1,23 @@
 Projekt: Zuul-schlecht
-Autoren: Michael Kölling und David J. Barnes
+Autoren: Michael Kï¿½lling und David J. Barnes
 
 Dieses Projekt ist Teil des Zusatzmaterials zum Buch
 
    Java lernen mit BlueJ.
-   Objects first - eine Einführung in Java, 6. Auflage
-   David J. Barnes und Michael Kölling
+   Objects first - eine Einfï¿½hrung in Java, 6. Auflage
+   David J. Barnes und Michael Kï¿½lling
    Pearson Education Deutschland, 2017
 
-Dieses Projekt ist das Grundgerüst für ein Adventure-Game.
-In dieser Version hat es ein paar Räume und bietet dem Spieler die Möglichkeit, sich zwischen diesen Räumen zu bewegen. Das ist alles.
+Dieses Projekt ist das Grundgerï¿½st fï¿½r ein Adventure-Game.
+In dieser Version hat es ein paar Rï¿½ume und bietet dem Spieler die Mï¿½glichkeit, sich zwischen diesen Rï¿½umen zu bewegen. Das ist alles.
 
-Um ein Spiel zu starten, erzeugen Sie eine Instanz von 'Spiel' und rufen die Methode 'spielen' auf.
+Um ein src.Spiel zu starten, erzeugen Sie eine Instanz von 'src.Spiel' und rufen die Methode 'spielen' auf.
 
-Diese Version des Spiels enthält einige schlechte Entwurfsentscheidungen. Sie sollte nicht als Basis für Erweiterungen am Projekt benutzt werden, bevor diese problematischen Entwurfsentscheidungen korrigiert wurden.
-Diese Version dient als ein Beispiel in der Diskussion über gute
-und schlechte Entwürfe (Kapitel 8 im Buch).
+Diese Version des Spiels enthï¿½lt einige schlechte Entwurfsentscheidungen. Sie sollte nicht als Basis fï¿½r Erweiterungen am Projekt benutzt werden, bevor diese problematischen Entwurfsentscheidungen korrigiert wurden.
+Diese Version dient als ein Beispiel in der Diskussion ï¿½ber gute
+und schlechte Entwï¿½rfe (Kapitel 8 im Buch).
 
-In Kapitel 8 des Buches ist ausführlich beschrieben, welche Probleme bestehen und wie sie behoben werden können.
+In Kapitel 8 des Buches ist ausfï¿½hrlich beschrieben, welche Probleme bestehen und wie sie behoben werden kï¿½nnen.
 
-Das Projekt 'Zuul-besser' enthält eine Version dieses Projektes mit einer besser entworfenen Klassenstruktur, in der die im Buch
-beschriebenen Schwächen behoben sind.
+Das Projekt 'Zuul-besser' enthï¿½lt eine Version dieses Projektes mit einer besser entworfenen Klassenstruktur, in der die im Buch
+beschriebenen Schwï¿½chen behoben sind.

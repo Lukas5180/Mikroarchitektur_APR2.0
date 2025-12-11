@@ -1,17 +1,18 @@
+
 /**
  *  Dies ist die Hauptklasse der Anwendung "Die Welt von Zuul".
  *  "Die Welt von Zuul" ist ein sehr einfaches, textbasiertes
  *  Adventure-Game. Ein Spieler kann sich in einer Umgebung bewegen,
- *  mehr nicht. Das Spiel sollte auf jeden Fall ausgebaut werden,
+ *  mehr nicht. Das src.Spiel sollte auf jeden Fall ausgebaut werden,
  *  damit es interessanter wird!
  * 
  *  Zum Spielen muss eine Instanz dieser Klasse erzeugt werden und
  *  an ihr die Methode "spielen" aufgerufen werden.
  * 
  *  Diese Instanz erzeugt und initialisiert alle anderen Objekte
- *  der Anwendung: Sie legt alle R?ume und einen Parser an und
- *  startet das Spiel. Sie wertet auch die Befehle aus, die der
- *  Parser liefert, und sorgt f?r ihre Ausf?hrung.
+ *  der Anwendung: Sie legt alle R?ume und einen src.Parser an und
+ *  startet das src.Spiel. Sie wertet auch die Befehle aus, die der
+ *  src.Parser liefert, und sorgt f?r ihre Ausf?hrung.
  * 
  * @author  Michael K?lling und David J. Barnes
  * @version 2016.02.29
@@ -23,7 +24,7 @@ public class Spiel
     private Raum aktuellerRaum;
         
     /**
-     * Erzeuge ein Spiel und initialisiere die interne Raumkarte.
+     * Erzeuge ein src.Spiel und initialisiere die interne Raumkarte.
      */
     public Spiel() 
     {
@@ -52,7 +53,7 @@ public class Spiel
         labor.setzeAusgaenge(draussen, buero, null, null);
         buero.setzeAusgaenge(null, null, null, labor);
 
-        aktuellerRaum = draussen;  // das Spiel startet draussen
+        aktuellerRaum = draussen;  // das src.Spiel startet draussen
     }
 
     /**
@@ -64,14 +65,14 @@ public class Spiel
         willkommenstextAusgeben();
 
         // Die Hauptschleife. Hier lesen wir wiederholt Befehle ein
-        // und f?hren sie aus, bis das Spiel beendet wird.
+        // und f?hren sie aus, bis das src.Spiel beendet wird.
                 
         boolean beendet = false;
         while (! beendet) {
             Befehl befehl = parser.liefereBefehl();
             beendet = verarbeiteBefehl(befehl);
         }
-        System.out.println("Danke f?r dieses Spiel. Auf Wiedersehen.");
+        System.out.println("Danke f?r dieses src.Spiel. Auf Wiedersehen.");
     }
 
     /**
@@ -81,7 +82,7 @@ public class Spiel
     {
         System.out.println();
         System.out.println("Willkommen zu Zuul!");
-        System.out.println("Zuul ist ein neues, unglaublich langweiliges Spiel.");
+        System.out.println("Zuul ist ein neues, unglaublich langweiliges src.Spiel.");
         System.out.println("Tippen Sie 'help', wenn Sie Hilfe brauchen.");
         System.out.println();
         System.out.println("Sie sind " + aktuellerRaum.gibBeschreibung());
@@ -102,9 +103,9 @@ public class Spiel
     }
 
     /**
-     * Verarbeite einen gegebenen Befehl (f?hre ihn aus).
-     * @param befehl   der zu verarbeitende Befehl.
-     * @return true    wenn der Befehl das Spiel beendet, false sonst
+     * Verarbeite einen gegebenen src.Befehl (f?hre ihn aus).
+     * @param befehl   der zu verarbeitende src.Befehl.
+     * @return true    wenn der src.Befehl das src.Spiel beendet, false sonst
      */
     private boolean verarbeiteBefehl(Befehl befehl) 
     {
@@ -146,7 +147,7 @@ public class Spiel
 
     /**
      * Versuche, in eine Richtung zu gehen. Wenn es einen Ausgang gibt,
-     * wechsele in den neuen Raum, ansonsten gib eine Fehlermeldung
+     * wechsele in den neuen src.Raum, ansonsten gib eine Fehlermeldung
      * aus.
      */
     private void wechsleRaum(Befehl befehl) 
@@ -159,7 +160,7 @@ public class Spiel
 
         String richtung = befehl.gibZweitesWort();
 
-        // Wir versuchen, den Raum zu verlassen.
+        // Wir versuchen, den src.Raum zu verlassen.
         Raum naechsterRaum = null;
         if(richtung.equals("north")) {
             naechsterRaum = aktuellerRaum.nordausgang;
@@ -199,8 +200,8 @@ public class Spiel
 
     /**
      * "quit" wurde eingegeben. ?berpr?fe den Rest des Befehls,
-     * ob das Spiel wirklich beendet werden soll.
-     * @return true  wenn der Befehl das Spiel beendet, false sonst
+     * ob das src.Spiel wirklich beendet werden soll.
+     * @return true  wenn der src.Befehl das src.Spiel beendet, false sonst
      */
     private boolean beenden(Befehl befehl) 
     {
@@ -209,7 +210,7 @@ public class Spiel
             return false;
         }
         else {
-            return true;  // Das Spiel soll beendet werden.
+            return true;  // Das src.Spiel soll beendet werden.
         }
     }
 }

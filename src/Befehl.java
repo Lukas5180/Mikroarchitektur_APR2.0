@@ -1,19 +1,20 @@
+
 /**
  * Diese Klasse ist Teil der Anwendung "Die Welt von Zuul".
  * "Die Welt von Zuul" ist ein sehr einfaches textbasiertes 
  * Adventure-Game.
  * 
  * Objekte dieser Klasse halten Informationen ?ber Befehle,
- * die der Benutzer eingegeben hat. Ein Befehl besteht momentan
+ * die der Benutzer eingegeben hat. Ein src.Befehl besteht momentan
  * aus zwei Zeichenketten: einem Befehlswort und einem zweiten
- * Wort. Beim Befehl "nimm karte" beispielsweise sind die beiden
+ * Wort. Beim src.Befehl "nimm karte" beispielsweise sind die beiden
  * Zeichenketten "nimm" und "karte".
  * 
  * Befehle werden von Benutzern dieser Klasse auf G?ltigkeit
- * ?berpr?ft. Wenn ein Spieler einen ung?ltigen Befehl eingegeben
+ * ?berpr?ft. Wenn ein Spieler einen ung?ltigen src.Befehl eingegeben
  * hat (ein unbekanntes Befehlswort), dann ist das Befehlswort <null>.
  *
- * Wenn der Befehl nur aus einem Wort bestand, dann ist das
+ * Wenn der src.Befehl nur aus einem Wort bestand, dann ist das
  * zweite Wort <null>.
  * 
  * @author  Michael K?lling und David J. Barnes
@@ -29,8 +30,8 @@ class Befehl
      * Erzeuge ein Befehlsobjekt. Beide W?rter m?ssen angegeben werden,
      * aber jedes oder beide d?rfen 'null' sein.
      * @param erstesWort   das erste Wort des Befehls. Sollte
-     *                     'null' sein, wenn dieser Befehl als nicht
-     *                     vom Spiel erkannt gekennzeichnet werden soll.
+     *                     'null' sein, wenn dieser src.Befehl als nicht
+     *                     vom src.Spiel erkannt gekennzeichnet werden soll.
      * @param zweitesWort  das zweite Wort des Befehls
      */
     public Befehl(String erstesWort, String zweitesWort)
@@ -41,7 +42,7 @@ class Befehl
 
     /**
      * Liefere das Befehlswort (das erste Wort) dieses Befehls.
-     * Wenn der Befehl nicht verstanden wurde, ist das Ergebnis
+     * Wenn der src.Befehl nicht verstanden wurde, ist das Ergebnis
      * 'null'.
      * @return  das Befehlswort
      */
@@ -60,7 +61,7 @@ class Befehl
     }
 
     /**
-     * @return  true, wenn dieser Befehl nicht verstanden wurde
+     * @return  true, wenn dieser src.Befehl nicht verstanden wurde
      */
     public boolean istUnbekannt()
     {
@@ -68,7 +69,7 @@ class Befehl
     }
 
     /**
-     * @return  true, wenn dieser Befehl ein zweites Wort hat
+     * @return  true, wenn dieser src.Befehl ein zweites Wort hat
      */
     public boolean hatZweitesWort()
     {

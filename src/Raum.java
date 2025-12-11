@@ -5,11 +5,11 @@
  * "Die Welt von Zuul" ist ein sehr einfaches textbasiertes 
  * Adventure-Game.
  * 
- * Ein "Raum" repr?sentiert einen Ort in der virtuellen Landschaft des
- * Spiels. Ein Raum ist mit anderen R?umen ?ber Ausg?nge verbunden.
+ * Ein "src.Raum" repr?sentiert einen Ort in der virtuellen Landschaft des
+ * Spiels. Ein src.Raum ist mit anderen R?umen ?ber Ausg?nge verbunden.
  * M?gliche Ausg?nge liegen im Norden, Osten, S?den und Westen.
- * F?r jede Richtung h?lt ein Raum eine Referenz auf den 
- * benachbarten Raum.
+ * F?r jede Richtung h?lt ein src.Raum eine Referenz auf den
+ * benachbarten src.Raum.
  * 
  * @author  Michael K?lling und David J. Barnes
  * @version 2016.02.29
@@ -23,7 +23,7 @@ public class Raum
     public Raum westausgang;
 
     /**
-     * Erzeuge einen Raum mit einer Beschreibung. Ein Raum
+     * Erzeuge einen src.Raum mit einer Beschreibung. Ein src.Raum
      * hat anfangs keine Ausg?nge. Eine Beschreibung hat die Form 
      * "in einer K?che" oder "auf einem Sportplatz".
      * @param beschreibung  die Beschreibung des Raums
@@ -35,7 +35,7 @@ public class Raum
 
     /**
      * Definiere die Ausg?nge dieses Raums. Jede Richtung
-     * f?hrt entweder in einen anderen Raum oder ist 'null'
+     * f?hrt entweder in einen anderen src.Raum oder ist 'null'
      * (kein Ausgang).
      * @param norden  der Nordausgang
      * @param osten   der Ostausgang

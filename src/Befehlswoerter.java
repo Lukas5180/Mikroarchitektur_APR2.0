@@ -1,10 +1,11 @@
+
 /**
  * Diese Klasse ist Teil der Anwendung "Die Welt von Zuul".
  * "Die Welt von Zuul" ist ein sehr einfaches textbasiertes 
  * Adventure-Game.
  * 
  * Diese Klasse h?lt eine Aufz?hlung aller Befehlsw?rter, die dem
- * Spiel bekannt sind. Mit ihrer Hilfe werden eingetippte Befehle
+ * src.Spiel bekannt sind. Mit ihrer Hilfe werden eingetippte Befehle
  * erkannt.
  *
  * @author  Michael K?lling und David J. Barnes
@@ -28,9 +29,9 @@ class Befehlswoerter
 
     /**
      * Pr?fe, ob eine gegebene Zeichenkette ein g?ltiger
-     * Befehl ist.
+     * src.Befehl ist.
      * @return 'true', wenn die gegebene Zeichenkette ein g?ltiger
-     * Befehl ist, 'false' sonst.
+     * src.Befehl ist, 'false' sonst.
      */
     public boolean istBefehl(String eingabe)
     {

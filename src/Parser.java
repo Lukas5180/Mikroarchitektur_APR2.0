@@ -5,27 +5,27 @@ import java.util.Scanner;
  * "Die Welt von Zuul" ist ein sehr einfaches textbasiertes 
  * Adventure-Game. 
  * 
- * Dieser Parser liest Benutzereingaben und wandelt sie in
- * Befehle für das Adventure-Game um. Bei jedem Aufruf
+ * Dieser src.Parser liest Benutzereingaben und wandelt sie in
+ * Befehle fï¿½r das Adventure-Game um. Bei jedem Aufruf
  * liest er eine Zeile von der Konsole und versucht, diese als
- * einen Befehl aus bis zu zwei Wörtern zu interpretieren. Er
- * liefert den Befehl als ein Objekt der Klasse Befehl zurück.
+ * einen src.Befehl aus bis zu zwei Wï¿½rtern zu interpretieren. Er
+ * liefert den src.Befehl als ein Objekt der Klasse src.Befehl zurï¿½ck.
  * 
- * Der Parser verfügt über einen Satz an bekannten Befehlen. Er
+ * Der src.Parser verfï¿½gt ï¿½ber einen Satz an bekannten Befehlen. Er
  * vergleicht die Eingabe mit diesen Befehlen. Wenn die Eingabe
- * keinen bekannten Befehl enthält, dann liefert der Parser ein als 
- * unbekannter Befehl gekennzeichnetes Objekt zurück.
+ * keinen bekannten src.Befehl enthï¿½lt, dann liefert der src.Parser ein als
+ * unbekannter src.Befehl gekennzeichnetes Objekt zurï¿½ck.
  * 
- * @author  Michael Kölling und David J. Barnes
+ * @author  Michael Kï¿½lling und David J. Barnes
  * @version 2016.02.29
  */
 class Parser 
 {
-    private Befehlswoerter befehle;  // hält die gültigen Befehlswörter
-    private Scanner leser;           // Lieferant für eingegebene Befehle
+    private Befehlswoerter befehle;  // hï¿½lt die gï¿½ltigen Befehlswï¿½rter
+    private Scanner leser;           // Lieferant fï¿½r eingegebene Befehle
 
     /**
-     * Erzeuge einen Parser, der Befehle von der Konsole einliest.
+     * Erzeuge einen src.Parser, der Befehle von der Konsole einliest.
      */
     public Parser() 
     {
@@ -34,11 +34,11 @@ class Parser
     }
 
     /**
-     * @return Den nächsten Befehl des Benutzers.
+     * @return Den nï¿½chsten src.Befehl des Benutzers.
      */
     public Befehl liefereBefehl() 
     {
-        String eingabezeile;   // für die gesamte Eingabezeile
+        String eingabezeile;   // fï¿½r die gesamte Eingabezeile
         String wort1 = null;
         String wort2 = null;
 
@@ -46,7 +46,7 @@ class Parser
 
         eingabezeile = leser.nextLine();
         
-        // Finde bis zu zwei Wörter in der Zeile
+        // Finde bis zu zwei Wï¿½rter in der Zeile
         Scanner zerleger = new Scanner(eingabezeile);
         if(zerleger.hasNext()) {
             wort1 = zerleger.next();     // erstes Wort lesen
@@ -56,9 +56,9 @@ class Parser
             }
         }
         
-        // Jetzt prüfen, ob der Befehl bekannt ist. Wenn ja, erzeugen
-        // wir das passende Befehl-Objekt. Wenn nicht, erzeugen wir
-        // einen unbekannten Befehl mit 'null'.
+        // Jetzt prï¿½fen, ob der src.Befehl bekannt ist. Wenn ja, erzeugen
+        // wir das passende src.Befehl-Objekt. Wenn nicht, erzeugen wir
+        // einen unbekannten src.Befehl mit 'null'.
         if(befehle.istBefehl(wort1)) {
             return new Befehl(wort1, wort2);
         }
