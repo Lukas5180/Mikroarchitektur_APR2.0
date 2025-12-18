@@ -82,6 +82,7 @@ public class Spiel
         System.out.println("Danke f?r dieses src.Spiel. Auf Wiedersehen.");
     }
 
+
     /**
      * Einen Begr??ungstext f?r den Spieler ausgeben.
      */
